@@ -1,0 +1,20 @@
+<h2>All Products</h2>
+<ul>
+    {% for p in all_products %}
+        <li>{{ p.name }} - {{ p.price }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Filtered (price=100)</h2>
+<ul>
+    {% for p in filtered %}
+        <li>{{ p.name }} - {{ p.price }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Ordered by price desc</h2>
+<ul>
+    {% for p in ordered %}
+        <li>{{ p.name }} - {{ p.price }}</li>
+    {% endfor %}
+</ul>
